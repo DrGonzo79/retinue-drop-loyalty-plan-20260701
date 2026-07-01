@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Retinue — Shopify Drop Loyalty Engine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="brand">Retinue</div><a href="docs/PRD.md">PRD</a><a href="docs/GTM.md">GTM</a><a href="research/notes.md">Research</a></nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Shopify + Klaviyo drop retention</p>
+        <h1>Reward the buyers who came before.</h1>
+        <p class="lede">Retinue turns limited-drop purchase history into VIP tiers, early-access segments, and paid member boxes so every launch compounds the audience instead of starting from zero.</p>
+        <div class="cta-row"><a class="button" href="#dashboard">View prototype</a><a class="button ghost" href="docs/OFFICE_HOURS.md">Read diagnostic</a></div>
+      </div>
+      <div class="mock-card launch-card">
+        <div class="card-top"><span>Next drop</span><strong>Midnight Capsule</strong></div>
+        <div class="timeline"><span class="active">VIP opens 9:00</span><span>Repeat buyers 10:00</span><span>Public 12:00</span></div>
+        <div class="inventory"><div style="width:68%"></div></div>
+        <p>412 units reserved for proven buyers before public launch.</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="kpis">
+      <article><span>Repeat-buyer revenue</span><strong id="repeatRevenue">$84.2K</strong><em>+18% vs last drop</em></article>
+      <article><span>Resolved buyers</span><strong>12,418</strong><em>93% confidence coverage</em></article>
+      <article><span>VIP conversion</span><strong id="vipConversion">41%</strong><em>Founding Collectors</em></article>
+      <article><span>Trend signal</span><strong>+1956%</strong><em>Shopify ecommerce website growth</em></article>
+    </section>
+
+    <section id="dashboard" class="dashboard">
+      <div class="section-head"><p class="eyebrow">Launch command center</p><h2>Know who earned access before Klaviyo sends.</h2></div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Drop tiers</h3>
+          <div class="tier"><span class="dot gold"></span><div><strong>Founding Collectors</strong><p>Bought 3+ drops or $750 lifetime spend</p></div><b>1,082</b></div>
+          <div class="tier"><span class="dot purple"></span><div><strong>Repeat Buyers</strong><p>Bought 2 drops, no refund history</p></div><b>3,944</b></div>
+          <div class="tier"><span class="dot blue"></span><div><strong>First Drop Alumni</strong><p>Bought the last launch only</p></div><b>7,392</b></div>
+        </div>
+        <div class="panel">
+          <h3>Klaviyo flow preview</h3>
+          <ol class="flow">
+            <li><span>09:00</span> Founding Collectors: private link + member box upsell</li>
+            <li><span>10:00</span> Repeat Buyers: 15% code, 90-minute access</li>
+            <li><span>11:30</span> Alumni: waitlist warning and social proof</li>
+            <li><span>12:00</span> Public list opens after VIP reserve expires</li>
+          </ol>
+        </div>
+      </div>
+      <div class="panel graph-panel">
+        <h3>Retention between drops</h3>
+        <div class="bars" aria-label="Retention bar chart">
+          <div><span style="height:38%"></span><label>Drop 1→2<br>22%</label></div>
+          <div><span style="height:47%"></span><label>Drop 2→3<br>28%</label></div>
+          <div><span style="height:69%"></span><label>With Retinue<br>41%</label></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow">
+      <div class="section-head"><p class="eyebrow">Key workflow</p><h2>From order history to launch-ready segments in four steps.</h2></div>
+      <div class="steps">
+        <article><b>1</b><h3>Import drops</h3><p>Pull Shopify orders and tag historical launches by product, collection, or date window.</p></article>
+        <article><b>2</b><h3>Resolve buyers</h3><p>Merge repeat humans across guest checkout, email changes, phone, and shipping evidence.</p></article>
+        <article><b>3</b><h3>Set perks</h3><p>Define early access, discount codes, reserved inventory, and member-box offers by tier.</p></article>
+        <article><b>4</b><h3>Measure lift</h3><p>Report repeat-buyer share, VIP revenue, subscription upgrades, and unsubscribes.</p></article>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <div><p class="eyebrow">Offer ladder</p><h2>Pricing tied to launch value.</h2></div>
+      <div class="price-grid">
+        <article><span>Free</span><h3>Drop Retention Audit</h3><p>Upload a Shopify export and see hidden repeat-buyer cohorts.</p></article>
+        <article class="featured"><span>$99/mo</span><h3>Launch</h3><p>Buyer graph, tier builder, Klaviyo sync, and launch report.</p></article>
+        <article><span>$299/mo</span><h3>Pro</h3><p>Member boxes, holdouts, agency exports, and advanced attribution.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>Built from a public Idea of the Day plan. <a href="docs/CEO_REVIEW.md">CEO review</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
