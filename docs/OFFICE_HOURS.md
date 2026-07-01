@@ -22,7 +22,7 @@ A creator has a new drop next Friday. They need to identify proven buyers by dro
 2. Import historical orders and manually inspect identity-stitch confidence with founders.
 3. Create three tiers: Insider, Repeat Buyer, Founding Collector.
 4. Push tier segments into Klaviyo and reserve early access for the top tier.
-5. Measure repeat-buyer share, VIP conversion, revenue from early-access buyers, unsubscribes, and operational time saved.
+5. Measure repeat-buyer share, VIP conversion, revenue from early-access buyers, opt-outs, and operational time saved.
 6. Interview founders after launch: would they pay before the next drop, and what would make them uninstall?
 
 ## Future-fit

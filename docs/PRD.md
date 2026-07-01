@@ -52,7 +52,7 @@ Shopify drop brands lack a reliable, operational buyer graph across launches. Th
 - BuyerProfile: resolved identity, confidence score, linked orders, lifetime drop count, tier.
 - Tier: rules, perks, early-access window, discount, subscription offer.
 - SegmentSync: Klaviyo list/segment ID, sync status, last run.
-- LaunchReport: cohort counts, revenue, conversion, retention, unsubscribes, holdout results.
+- LaunchReport: cohort counts, revenue, conversion, retention, opt-outs, holdout results.
 
 ## AI / model strategy
 
